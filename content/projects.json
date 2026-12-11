@@ -1,0 +1,15 @@
+{
+  "eyebrow": "02 / Architektonické koncepty",
+  "heading": "Priestor pre výnimočnosť.",
+  "description": "Inšpirácie pre moderné bývanie a architektúru. Ilustračné vizualizácie, nie realizované stavby.",
+  "project_1_title": "Villa Lumina",
+  "project_1_category": "REZIDENČNÁ ARCHITEKTÚRA / KONCEPT",
+  "project_1_description": "Koncept moderného rodinného domu s čistými líniami, otvoreným priestorom a prirodzeným osvetlením.",
+  "project_1_image": "/assets/images/villa-lumina.webp",
+  "project_1_alt": "Vizualizácia modernej rezidencie",
+  "project_2_title": "Ridge House",
+  "project_2_category": "MODERNÁ ARCHITEKTÚRA / KONCEPT",
+  "project_2_description": "Koncept moderného domu so sedlovou strechou, prírodným kameňom, drevom a veľkými presklenými plochami.",
+  "project_2_image": "/assets/images/ridge-house.webp",
+  "project_2_alt": "Ilustračná vizualizácia modernej rezidencie v kopcovitej krajine"
+}
